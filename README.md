@@ -1,4 +1,4 @@
-# BSD3513 Lab 5 — Image Classification with ResNet18 (CPU)
+# Image Classification with ResNet18 (CPU)
 
 A simple web app that classifies images using a **pre-trained ResNet18** model (ImageNet-1K, 1,000 classes) built with **PyTorch** and **Streamlit**, configured to run on **CPU only**[cite: 79].
 

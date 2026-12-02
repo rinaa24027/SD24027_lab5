@@ -1,8 +1,3 @@
-# ResNet18 Image Classifier (CPU only)
-
-BSD3513 Introduction to Artificial Intelligence – Lab Report 5 (Computer Vision)
-Student ID: SD24027
-
 A simple web app that classifies images with a **pre-trained ResNet18** (ImageNet-1K, 1000 classes).
 It runs on **CPU only** using **PyTorch** and **Streamlit**.
 

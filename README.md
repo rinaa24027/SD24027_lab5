@@ -17,11 +17,6 @@ It runs on **CPU only** using **PyTorch** and **Streamlit**.
 2. Tensor `[1, 3, 224, 224]` → ResNet18 (`model.eval()`, `torch.no_grad()`) → 1000 logits
 3. `softmax` → probabilities → `topk(5)` → table + bar chart
 
-## Screenshots
-| Interface | Cat | German shepherd | Blurred house |
-|---|---|---|---|
-| ![](screenshots/app_interface.png) | ![](screenshots/result1_cat.png) | ![](screenshots/result2_german_shepherd.png) | ![](screenshots/result3_blurred_house.png) |
-
 ## Run locally
 ```bash
 git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git

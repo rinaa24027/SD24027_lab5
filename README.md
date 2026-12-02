@@ -29,7 +29,6 @@ The first run downloads the ResNet18 weights (about 45 MB), so it needs internet
 ## Files
 - `SD24027_Lab5.py` – the Streamlit app
 - `requirements.txt` – Python packages (CPU build of PyTorch)
-- `screenshots/` – test results used in the report
 
 ## Tags
 `computer-vision` `image-classification` `resnet18` `pytorch` `streamlit` `cpu` `imagenet`

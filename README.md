@@ -2,6 +2,7 @@ A simple web app that classifies images with a **pre-trained ResNet18** (ImageNe
 It runs on **CPU only** using **PyTorch** and **Streamlit**.
 
 **Live app:** https://sd24027lab5-69kourhokdihvkgfqk5qzj.streamlit.app/
+
 **GitHub:** https://github.com/rinaa24027/SD24027_lab5
 
 ## Features
